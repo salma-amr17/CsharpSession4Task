@@ -135,7 +135,7 @@ namespace Csharp {
             PrintBookInfo("clean code");
             PrintBookInfo("clean code", 300);
 
-            Console.WriteLine("*********************************");
+            Console.WriteLine("*******************************");
 
             //            Using the PrintBookInfo method from the question above, call it by naming the
             //            parameters, passing pages before title.
